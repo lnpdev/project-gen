@@ -39,7 +39,7 @@ cargo --version
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/DankDown10256/project-gen/
+git clone https://github.com/lnpdev/project-gen/
 ```
 
 ### 2. Enter the directory
