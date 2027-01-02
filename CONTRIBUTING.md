@@ -10,11 +10,11 @@ submitted as patches by email, not as GitHub pull requests.
 ```bash
    git format-patch -1 HEAD
 ```
-3. Send the patch by email to: **lucasp.linux@gmail.com**
+3. Send the patch by email to: **lnpdotdev@gmail.com**
 
    You can use `git send-email` directly:
 ```bash
-   git send-email --to=lucasp.linux@gmail.com 0001-your-patch.patch
+   git send-email --to=lnpdotdev@gmail.com 0001-your-patch.patch
 ```
 
 ## Sign-off requirement
